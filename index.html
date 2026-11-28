@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>Club Arena</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#080808;color:#fff}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #29200c}
+.logo{font-size:25px;font-weight:900;color:#e6b84a}
+.logo span{color:white}
+nav a{color:#ccc;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{padding:75px 7%;background:radial-gradient(ellipse at 80% 30%,#48350d 0%,#15110a 35%,#080808 75%)}
+.tag{color:#e6b84a;letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(42px,8vw,76px);margin:18px 0;line-height:1.05}
+h1 span{color:#e6b84a}
+.hero p{color:#aaa;max-width:500px;line-height:1.7}
+.btn{display:inline-block;margin-top:28px;padding:14px 25px;background:#e6b84a;color:#111;text-decoration:none;font-weight:bold;border-radius:5px}
+section{padding:45px 7%}
+h2{font-size:27px;margin-bottom:22px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#151515;border:1px solid #302818;padding:25px;border-radius:12px}
+.card h3{color:#e6b84a;margin-bottom:12px}
+.card p{color:#aaa;line-height:1.6;font-size:14px}
+.status{color:#8fd69b;font-size:12px;margin-top:15px}
+footer{text-align:center;padding:25px;color:#777;border-top:1px solid #29200c;font-size:12px}
+@media(max-width:600px){header{padding:18px 5%}nav a{margin-left:10px;font-size:12px}.hero{padding:60px 6%}section{padding:35px 6%}}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">CLUB <span>ARENA</span></div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#games">Games</a>
+  <a href="#about">About</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="tag">WELCOME TO THE ARENA</div>
+ <h1>PLAY. COMPETE.<br><span>CONQUER.</span></h1>
+ <p>Your arena for exciting gaming challenges, friendly competition and community. Your journey starts here.</p>
+ <a class="btn" href="#games">EXPLORE ARENA</a>
+</section>
+
+<section id="games">
+ <h2>Explore the Arena</h2>
+ <div class="cards">
+  <div class="card">
+   <h3>🎮 Games</h3>
+   <p>Discover games and exciting challenges.</p>
+   <div class="status">Coming Soon</div>
+  </div>
+  <div class="card">
+   <h3>🏆 Tournaments</h3>
+   <p>Compete with other players and test your skills.</p>
+   <div class="status">Coming Soon</div>
+  </div>
+  <div class="card">
+   <h3>⭐ Leaderboard</h3>
+   <p>Track player rankings and celebrate achievements.</p>
+   <div class="status">Coming Soon</div>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <h2>About Club Arena</h2>
+ <p style="color:#aaa;line-height:1.8">A community built for players. Join us as we build a new gaming experience.</p>
+</section>
+</main>
+
+<footer>© 2026 Club Arena. All rights reserved.</footer>
+</body>
+</html>
